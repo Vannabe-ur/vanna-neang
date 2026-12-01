@@ -13,6 +13,7 @@ type Project = {
   tools: string;
   color: string;
   category: string;
+  repoUrl?: string;
 };
 
 const projects: Project[] = [
@@ -26,6 +27,7 @@ const projects: Project[] = [
     tools: "Odoo · Python · PostgreSQL · XML · Sales · Inventory",
     color: "#111111",
     category: "Odoo",
+    repoUrl: "https://github.com/Vannabe-ur/Home-Furniture-POC-with-Odoo",
   },
   {
     number: "02",
@@ -37,6 +39,7 @@ const projects: Project[] = [
     tools: "Python · FastAPI · Google Cloud Platform · HTML/CSS/JS",
     color: "#2fb344",
     category: "AI",
+    repoUrl: "https://github.com/Vannabe-ur/Bhai",
   },
   {
     number: "03",
@@ -59,6 +62,7 @@ const projects: Project[] = [
     tools: "Apache Spark · Airflow · MySQL · Streamlit · Docker Compose",
     color: "#1f7ad0",
     category: "Data Science",
+    repoUrl: "https://github.com/Vannabe-ur/Air-Quality-pipeline",
   },
   {
     number: "05",
@@ -70,6 +74,7 @@ const projects: Project[] = [
     tools: "ESP8266 · MySQL/MariaDB · HTML/CSS",
     color: "#2fb344",
     category: "IoT",
+    repoUrl: "https://github.com/Vannabe-ur/Water-Level-Monitoring",
   },
   {
     number: "06",
@@ -92,6 +97,7 @@ const projects: Project[] = [
     tools: "C/C++ · Arduino IDE · ESP8266 · MFRC522 · SSD1306",
     color: "#f0b43c",
     category: "Embedded",
+    repoUrl: "https://github.com/Vannabe-ur/ESP8866-RFID-Access-System",
   },
   {
     number: "08",
@@ -103,6 +109,7 @@ const projects: Project[] = [
     tools: "Python · Scikit-learn · Flask · Pandas",
     color: "#111111",
     category: "Machine Learning",
+    repoUrl: "https://github.com/Vannabe-ur/Message-spam-ham-detection",
   },
 ];
 
@@ -242,12 +249,14 @@ export default function Home() {
             <p className="jp">こんにちは！</p>
             <h1>This is Vanna NEANG!</h1>
             <p>
-              Fifth-year Data Science student and Odoo Solutions Architect at the Institute of Technology of Cambodia, specializing in bridging complex business operations with robust technical systems. 
-              Hands-on experience architecting custom enterprise resource planning workflows, real-time data pipelines, and IoT sensor integrations. 
-              Passionate about translating messy operational challenges into scalable, data-driven software solutions.
+              Data Science student with hands-on experience in ERP customization, data engineering, and IoT development. I enjoy building complete solutions—from understanding the business problem to connecting hardware, data, and software into something useful.
             </p>
             <p>
-              Odoo Solutions Architect | ERP Systems & Workflow Automation | Data Engineer | UX/UI Design | IoT & Embedded Systems
+              Odoo Solutions Architect | ERP Systems & Workflow Automation | Data Engineer | IoT & Embedded Systems 
+            </p>
+
+            <p>
+              Sidequest: UX/UI Design
             </p>
             <a className="btn" href="#about">
               Read More
@@ -282,7 +291,7 @@ export default function Home() {
                   <h3>Current chapter</h3>
                   <em>Data Science @ ITC</em>
                   <p>
-                    Fifth-year engineering student in the Department of Applied Mathematics and Statistics.
+                    Engineering student in the Department of Applied Mathematics and Statistics.
                   </p>
                 </article>
                 <article className="sk reveal-card" data-reveal>
@@ -410,6 +419,20 @@ export default function Home() {
                     <span className="tool-line">{project.tools}</span>
                     <span className="stack-divider"> | </span>
                     <span className="case-link">View details ↗</span>
+                    {project.repoUrl && (
+                      <>
+                        <span className="stack-divider"> | </span>
+                        <a
+                          className="case-link"
+                          href={project.repoUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          onClick={(event) => event.stopPropagation()}
+                        >
+                          GitHub repo ↗
+                        </a>
+                      </>
+                    )}
                   </small>
                 </div>
               </article>
@@ -472,7 +495,6 @@ export default function Home() {
               <p>Dept. of Applied Mathematics and Statistics</p>
               <p>Engineering&apos;s Degree of Data Science</p>
               <p className="m">
-                4th year, GPA 3.0 / 4.0<br /> 
                 Statistics, Machine Learning, Data Analysis, Artificial Intelligence, Internet of Things (IoT), Data Visualization, Database Management, and Software Development.
               </p>
             </article>
@@ -498,7 +520,7 @@ export default function Home() {
               style={{ "--c": "#1f7ad0" } as React.CSSProperties}
             >
               <h3>Learning participation</h3>
-              <span className="cnt">3 sessions</span>
+              <span className="cnt">4 sessions</span>
               <ul>
                 <li>
                   <b>14-16 Nov 2026</b>
@@ -575,7 +597,7 @@ export default function Home() {
               data-reveal
               style={{ "--c": "#f0b43c" } as React.CSSProperties}
             >
-              <h3>Competitions</h3>
+              <h3>Competitions and Conferences</h3>
               <span className="cnt">4 entries</span>
               <ul>
                 <li>
@@ -638,7 +660,7 @@ export default function Home() {
               <span className="logo-mark">in</span>
               <span>
                 <b>LinkedIn</b>
-                <small>neang-vanna2129</small>
+                <small>Neang Vanna</small>
               </span>
             </a>
             <a
