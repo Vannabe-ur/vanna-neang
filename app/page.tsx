@@ -520,8 +520,18 @@ export default function Home() {
               style={{ "--c": "#1f7ad0" } as React.CSSProperties}
             >
               <h3>Learning participation</h3>
-              <span className="cnt">4 sessions</span>
+              <span className="cnt">5 sessions</span>
               <ul>
+                <li>
+                  <b>09 Dec 2026</b>
+                  <span>
+                    AI Career Readiness
+                    <small>
+                      ASEAN Foundation
+                    </small>
+                    <small>ITC (Phnom Penh), Cambodia</small>
+                  </span>
+                </li>
                 <li>
                   <b>14-16 Nov 2026</b>
                   <span>
